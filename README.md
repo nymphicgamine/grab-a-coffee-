@@ -7,6 +7,10 @@
 
 > bot barista discord retro pixel-art — seduh kopi virtual lewat animasi bertahap, koleksi resep kalcer, dan dapetin struk kafe + kartu barista visual otomatis.
 
+### 📚 referensi & sumber materi
+mekanik seduh, progresi alat barista (*blade grinder*, *french press*, *moka pot*, *v60*, hingga *espresso machine*), metode *japanese iced coffee*, serta detail rasio & variabel ekstraksi di bot ini merujuk pada buku panduan:
+
+* ***the coffee survival guide: brewing café-quality coffee at home, with straight talk on freshness, gear, recipes and what really makes a great cup*** — oleh **canadian barista institute** ([canadianbaristainstitute.com](https://canadianbaristainstitute.com))
 ---
 
 ### ✨ fitur utama
